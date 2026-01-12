@@ -40,8 +40,9 @@ export default function AboutUs() {
           className="max-w-4xl mx-auto text-center mb-16"
         >
           <p className="text-lg text-slate-700 leading-relaxed">
-            Experience Bali's best with Rama Bali Tour. Affordable car hire and
-            personalized tours to explore Bali's stunning destinations.
+            Experience Bali's best with Mesari Artadana Tour and Travel.
+            Affordable car hire and personalized tours to explore Bali's
+            stunning destinations.
             <br />
             Book now for an unforgettable journey!
           </p>
@@ -55,9 +56,9 @@ export default function AboutUs() {
           transition={{ duration: 0.5 }}
           className="flex items-center justify-center mb-16"
         >
-          <div className="h-px bg-gradient-to-r from-transparent via-emerald-600 to-transparent w-64" />
-          <Palmtree className="mx-4 text-emerald-600" size={24} />
-          <div className="h-px bg-gradient-to-r from-transparent via-emerald-600 to-transparent w-64" />
+          <div className="h-px bg-gradient-to-r from-transparent via-yellow-500 to-transparent w-64" />
+          <Palmtree className="mx-4 text-yellow-500" size={24} />
+          <div className="h-px bg-gradient-to-r from-transparent via-yellow-500 to-transparent w-64" />
         </motion.div>
 
         {/* Services Grid */}
@@ -71,7 +72,7 @@ export default function AboutUs() {
               transition={{ duration: 0.6, delay: index * 0.2 }}
               className="text-center"
             >
-              <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-full mb-4">
+              <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-yellow-500 to-yellow-600 rounded-full mb-4">
                 <service.icon className="text-white" size={28} />
               </div>
               <h3 className="text-xl font-semibold text-slate-800 mb-3">
@@ -92,9 +93,9 @@ export default function AboutUs() {
           transition={{ duration: 0.5 }}
           className="flex items-center justify-center mb-16"
         >
-          <div className="h-px bg-gradient-to-r from-transparent via-emerald-600 to-transparent w-64" />
-          <Palmtree className="mx-4 text-emerald-600" size={24} />
-          <div className="h-px bg-gradient-to-r from-transparent via-emerald-600 to-transparent w-64" />
+          <div className="h-px bg-gradient-to-r from-transparent via-yellow-500 to-transparent w-64" />
+          <Palmtree className="mx-4 text-yellow-500" size={24} />
+          <div className="h-px bg-gradient-to-r from-transparent via-yellow-500 to-transparent w-64" />
         </motion.div>
 
         {/* Private Car Booking Section */}
@@ -122,7 +123,7 @@ export default function AboutUs() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mb-8"
           >
-            <p className="text-2xl md:text-3xl font-bold text-emerald-600 mb-2">
+            <p className="text-2xl md:text-3xl font-bold text-yellow-500 mb-2">
               For Only 38 USD or 600K
             </p>
             <p className="text-xl text-blue-600 font-medium">
@@ -139,7 +140,7 @@ export default function AboutUs() {
             <Button
               asChild
               size="lg"
-              className="bg-gradient-to-r from-emerald-600 to-green-700 hover:from-emerald-700 hover:to-green-800 text-white text-lg px-12 py-6 h-auto"
+              className="bg-gradient-to-r from-yellow-600 to-yellow-700 hover:from-yellow-700 hover:to-yellow-800 text-white text-lg px-12 py-6 h-auto"
             >
               <a
                 href={getWhatsAppUrl(WHATSAPP_MESSAGES.bookDriver)}

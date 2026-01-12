@@ -50,7 +50,7 @@ export default function Hero() {
             <Button
               asChild
               size="lg"
-              className="bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-lg px-8"
+              className="bg-gradient-to-r from-yellow-500 to-yellow-600 hover:from-yellow-600 hover:to-yellow-700 text-lg px-8"
             >
               <a
                 href={getWhatsAppUrl(WHATSAPP_MESSAGES.exploreDestinations)}

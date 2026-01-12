@@ -24,13 +24,10 @@ export default function Footer() {
           >
             <div className="mb-4">
               <img
-                src="/images/ramalg.png"
-                alt="Ramatur Logo"
+                src="/images/msrlg.png"
+                alt="mesari artadana Logo"
                 className="h-16 w-auto object-contain mb-2"
               />
-              <p className="text-sm text-slate-300 italic">
-                Enjoy your holiday with us
-              </p>
             </div>
             <p className="text-slate-300 text-sm leading-relaxed">
               Your trusted partner for exploring Bali's breathtaking landscapes
@@ -50,7 +47,7 @@ export default function Footer() {
               <li>
                 <a
                   href="#"
-                  className="text-slate-300 hover:text-emerald-400 transition-colors text-sm"
+                  className="text-slate-300 hover:text-yellow-400 transition-colors text-sm"
                 >
                   Home
                 </a>
@@ -58,7 +55,7 @@ export default function Footer() {
               <li>
                 <a
                   href="#about"
-                  className="text-slate-300 hover:text-emerald-400 transition-colors text-sm"
+                  className="text-slate-300 hover:text-yellow-400 transition-colors text-sm"
                 >
                   About Us
                 </a>
@@ -66,7 +63,7 @@ export default function Footer() {
               <li>
                 <a
                   href="#car-rental"
-                  className="text-slate-300 hover:text-emerald-400 transition-colors text-sm"
+                  className="text-slate-300 hover:text-yellow-400 transition-colors text-sm"
                 >
                   Car Rental
                 </a>
@@ -74,7 +71,7 @@ export default function Footer() {
               <li>
                 <a
                   href="#tour-packages"
-                  className="text-slate-300 hover:text-emerald-400 transition-colors text-sm"
+                  className="text-slate-300 hover:text-yellow-400 transition-colors text-sm"
                 >
                   Tour Packages
                 </a>
@@ -82,7 +79,7 @@ export default function Footer() {
               <li>
                 <a
                   href="#top-destinations"
-                  className="text-slate-300 hover:text-emerald-400 transition-colors text-sm"
+                  className="text-slate-300 hover:text-yellow-400 transition-colors text-sm"
                 >
                   Destinations
                 </a>
@@ -102,28 +99,28 @@ export default function Footer() {
               <li className="flex items-start">
                 <MapPin
                   size={18}
-                  className="mr-2 mt-1 flex-shrink-0 text-emerald-400"
+                  className="mr-2 mt-1 flex-shrink-0 text-yellow-400"
                 />
                 <span className="text-slate-300 text-sm">
-                  Ubud, Bali, Indonesia
+                  Denpasar, Bali, Indonesia
                 </span>
               </li>
               <li className="flex items-start">
                 <Phone
                   size={18}
-                  className="mr-2 mt-1 flex-shrink-0 text-emerald-400"
+                  className="mr-2 mt-1 flex-shrink-0 text-yellow-400"
                 />
                 <span className="text-slate-300 text-sm">
-                  +62 878-4221-6006
+                  +62 8573-7128-970
                 </span>
               </li>
               <li className="flex items-start">
                 <Mail
                   size={18}
-                  className="mr-2 mt-1 flex-shrink-0 text-emerald-400"
+                  className="mr-2 mt-1 flex-shrink-0 text-yellow-400"
                 />
                 <span className="text-slate-300 text-sm">
-                  321ramawijaya@gmail.com
+                  mesariartadanatourandtravel@gmail.com
                 </span>
               </li>
             </ul>
@@ -140,21 +137,21 @@ export default function Footer() {
             <div className="flex gap-4">
               <a
                 href="#"
-                className="bg-slate-700 hover:bg-emerald-600 p-3 rounded-full transition-colors"
+                className="bg-slate-700 hover:bg-yellow-600 p-3 rounded-full transition-colors"
                 aria-label="Facebook"
               >
                 <Facebook size={20} />
               </a>
               <a
                 href="#"
-                className="bg-slate-700 hover:bg-emerald-600 p-3 rounded-full transition-colors"
+                className="bg-slate-700 hover:bg-yellow-600 p-3 rounded-full transition-colors"
                 aria-label="Instagram"
               >
                 <Instagram size={20} />
               </a>
               <a
                 href="#"
-                className="bg-slate-700 hover:bg-emerald-600 p-3 rounded-full transition-colors"
+                className="bg-slate-700 hover:bg-yellow-600 p-3 rounded-full transition-colors"
                 aria-label="Twitter"
               >
                 <Twitter size={20} />
@@ -172,7 +169,8 @@ export default function Footer() {
           className="border-t border-slate-700 pt-8 text-center"
         >
           <p className="text-slate-400 text-sm">
-            © {currentYear} Your Bali Vacation. All rights reserved.
+            © {currentYear} Mesari Artadana Tour and Travel. All rights
+            reserved.
           </p>
         </motion.div>
       </div>

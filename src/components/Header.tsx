@@ -1,18 +1,18 @@
-import { useState } from 'react'
-import { motion } from 'motion/react'
-import { Menu, X } from 'lucide-react'
-import { Button } from '@/components/ui/button'
-import { getWhatsAppUrl, WHATSAPP_MESSAGES } from '@/lib/constants'
+import { useState } from "react";
+import { motion } from "motion/react";
+import { Menu, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { getWhatsAppUrl, WHATSAPP_MESSAGES } from "@/lib/constants";
 
 export default function Header() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navItems = [
-    { name: 'Home', href: '#' },
-    { name: 'Destinations', href: '#destinations' },
-    { name: 'About', href: '#about' },
-    { name: 'Contact', href: '#contact' },
-  ]
+    { name: "Home", href: "#" },
+    { name: "Destinations", href: "#destinations" },
+    { name: "About", href: "#about" },
+    { name: "Contact", href: "#contact" },
+  ];
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md shadow-sm">
@@ -26,14 +26,11 @@ export default function Header() {
             className="flex items-center"
           >
             <a href="/" className="flex flex-col items-start">
-              <img 
-                src="/images/ramalg.png" 
-                alt="Ramatur Logo" 
+              <img
+                src="/images/msrlg.png"
+                alt="Ramatur Logo"
                 className="h-16 md:h-20 w-auto object-contain"
               />
-              <span className="text-xs md:text-sm text-slate-600 mt-1 italic">
-                Enjoy your holiday with us
-              </span>
             </a>
           </motion.div>
 
@@ -51,16 +48,20 @@ export default function Header() {
                 initial={{ opacity: 0, y: -10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.1 + index * 0.1 }}
-                className="text-slate-700 hover:text-emerald-600 transition-colors font-medium"
+                className="text-slate-700 hover:text-yellow-600 transition-colors font-medium"
               >
                 {item.name}
               </motion.a>
             ))}
-            <Button 
+            <Button
               asChild
-              className="bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700"
+              className="bg-gradient-to-r from-yellow-500 to-yellow-600 hover:from-yellow-600 hover:to-yellow-700"
             >
-              <a href={getWhatsAppUrl(WHATSAPP_MESSAGES.general)} target="_blank" rel="noopener noreferrer">
+              <a
+                href={getWhatsAppUrl(WHATSAPP_MESSAGES.general)}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 Book Now
               </a>
             </Button>
@@ -81,7 +82,7 @@ export default function Header() {
         {isMenuOpen && (
           <motion.div
             initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: 'auto' }}
+            animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             className="md:hidden mt-4 pb-4 space-y-4"
           >
@@ -89,17 +90,21 @@ export default function Header() {
               <a
                 key={item.name}
                 href={item.href}
-                className="block text-slate-700 hover:text-emerald-600 transition-colors font-medium"
+                className="block text-slate-700 hover:text-yellow-600 transition-colors font-medium"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {item.name}
               </a>
             ))}
-            <Button 
+            <Button
               asChild
-              className="w-full bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700"
+              className="w-full bg-gradient-to-r from-yellow-500 to-yellow-600 hover:from-yellow-600 hover:to-yellow-700"
             >
-              <a href={getWhatsAppUrl(WHATSAPP_MESSAGES.general)} target="_blank" rel="noopener noreferrer">
+              <a
+                href={getWhatsAppUrl(WHATSAPP_MESSAGES.general)}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 Book Now
               </a>
             </Button>
@@ -107,5 +112,5 @@ export default function Header() {
         )}
       </nav>
     </header>
-  )
+  );
 }

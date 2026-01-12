@@ -88,7 +88,7 @@ export default function CarRental() {
               {/* Read More Button */}
               <Button
                 asChild
-                className="w-full bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white"
+                className="w-full bg-gradient-to-r from-yellow-600 to-yellow-700 hover:from-yellow-700 hover:to-yellow-800 text-white"
               >
                 <a
                   href={getWhatsAppUrl(
@@ -115,7 +115,7 @@ export default function CarRental() {
           className="max-w-4xl mx-auto text-center"
         >
           <h2 className="text-3xl md:text-4xl font-bold text-slate-800 mb-6">
-            Welcome to Rama Bali Tour,
+            Welcome to Mesari Artadana Tour and Travel,
           </h2>
           <p className="text-lg text-slate-700 leading-relaxed">
             your trusted partner for exploring Bali's breathtaking landscapes

@@ -203,7 +203,7 @@ export default function TourPackages() {
                     {/* Button */}
                     <Button
                       asChild
-                      className="w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white"
+                      className="w-full bg-gradient-to-r from-yellow-500 to-yellow-600 hover:from-yellow-600 hover:to-yellow-700 text-white"
                     >
                       <a
                         href={getWhatsAppUrl(

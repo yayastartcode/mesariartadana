@@ -25,7 +25,7 @@ export default function CTASection() {
               <Button
                 asChild
                 size="lg"
-                className="bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white uppercase tracking-wide px-8"
+                className="bg-gradient-to-r from-yellow-600 to-yellow-700 hover:from-yellow-700 hover:to-yellow-800 text-white uppercase tracking-wide px-8"
               >
                 <a
                   href={getWhatsAppUrl(WHATSAPP_MESSAGES.customTour)}
